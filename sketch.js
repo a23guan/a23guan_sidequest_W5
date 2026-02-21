@@ -60,17 +60,7 @@ function draw() {
   text(level.name + "Sidequeset 5: Dreamscape", 10, 18);
   text("A/D or ←/→ move • Space/W/↑ jump • Fall = respawn", 10, 36);
 
-  text(
-    "platforms: " +
-      level.platforms.length +
-      " start: " +
-      level.start.x +
-      "," +
-      level.start.y,
-    10,
-    72,
-  );
-  pop;
+  pop();
 }
 
 function keyPressed() {

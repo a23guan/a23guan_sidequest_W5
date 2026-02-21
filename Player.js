@@ -20,6 +20,7 @@ class Player {
 
   drawPlayer() {
     push();
+    noStroke();
     rectMode(CORNER);
     fill(this.playerColour);
     rect(this.x, this.y, this.w, this.h, 8);
